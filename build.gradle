@@ -1,0 +1,4 @@
+// Top-level build file. Sem dependências de runtime: o jogo usa só o Android SDK.
+plugins {
+    id "com.android.application" version "8.5.2" apply false
+}
